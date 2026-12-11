@@ -1,0 +1,11 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints, (the control panel at /admin).",
+  "\"` runs the craft console (php craft) in it,",
+  "` says what the site is; `--run \"",
+  "` sets up webship-js with the Craft CMS step pack; `--run` runs the suite.",
+  "`bash cmd-craft-cms-project.sh",
+  "`bash cmd-tools-craft-cms-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://"
+]

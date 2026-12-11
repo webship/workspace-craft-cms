@@ -1,0 +1,12 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos),": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints, (the control panel at /admin).": ".ddev.site، أو مع `--runtime docker|podman|kubernetes|lando|docksal` على بيئة التشغيل تلك، على العنوان الذي يطبعه البناء، (لوحة التحكم على /admin).",
+  "\"` runs the craft console (php craft) in it,": "\"` يشغّل وحدة تحكم craft (php craft) فيه،",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the Craft CMS step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Craft CMS؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-craft-cms-project.sh": "`bash cmd-craft-cms-project.sh",
+  "`bash cmd-tools-craft-cms-cli.sh": "`bash cmd-tools-craft-cms-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "Craft CMS": "Craft CMS"
+}
