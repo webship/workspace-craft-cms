@@ -1,5 +1,9 @@
 # @webship.co/workspace-craft-cms
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-craft-cms) · [GitHub](https://github.com/webship/workspace-craft-cms) · [Issues](https://github.com/webship/workspace-craft-cms/issues) · [Releases](https://github.com/webship/workspace-craft-cms/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/craft-cms) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Craft CMS for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real Craft CMS site in a container, a craft console tool for the sites it built, the
 default account, the [Craft CMS step pack](https://github.com/webship/craft-cms-steps) wired into
@@ -22,15 +26,17 @@ only: there is no second account to log in as, and no role to be refused a page.
 It is made from the reference platform plugin,
 [`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-craft-cms   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-craft-cms   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate craft-cms                            # plugins.craft-cms in settings.yml
 bash core/scripts/plugins.sh --install craft-cms                             # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure craft-cms                           # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require craft-cms --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -89,6 +95,16 @@ A workspace that knows none of this (Webship Workspace 1.0.8 and older) ignores 
 
 The `workspacePlugin` block in `package.json` is the manifest the installer reads.
 
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Craft CMS (the build makes them with its own tools).
+
+| User | Role in Craft CMS | What they can do |
+| --- | --- | --- |
+| `administrator` | admin (Solo edition: one account) | Everything |
+
+Roles as Craft CMS documents them: https://craftcms.com/docs/5.x/system/user-management.html
+
 ## The commands
 
 Run them from a sites folder. `--help` is safe on both.
@@ -115,7 +131,6 @@ On DDEV the site answers at `https://mysite.ddev.site`, the control panel at `/a
 creates the project with Composer in the container from the starter `craftcms/craft`, and installs
 it with Craft's own `install/craft` command, which asks no question. The container tool gives the
 project its database settings: the plugin writes none. A project of the same name is deleted first.
-
 
 ### Runtimes
 
